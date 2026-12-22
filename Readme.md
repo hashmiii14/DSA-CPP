@@ -2,7 +2,7 @@
 
 Welcome to my DSA learning repository!
 
-I am currently learning **Data Structures and Algorithms (DSA) in C++** through the **Coder Army** course.
+I am currently learning **Data Structures and Algorithms (DSA) in C++** through the **Coder Army** .
 
 This repository documents my coding practice, lecture-wise programs, notes, and progress as I learn DSA from the basics.
 
